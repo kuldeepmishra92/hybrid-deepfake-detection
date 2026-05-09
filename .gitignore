@@ -1,0 +1,138 @@
+# ============================================================
+#   .gitignore for deepfake_3class — PyTorch / Python Project
+# ============================================================
+
+
+# ---------------------------
+# Virtual Environment
+# ---------------------------
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+
+# ---------------------------
+# Dataset (too large for git)
+# ---------------------------
+data______/
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+*.webp
+
+
+# ---------------------------
+# Model Checkpoints & Weights
+# ---------------------------
+checkpoints/
+saved_model/
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.bin
+*.safetensors
+
+
+# ---------------------------
+# Jupyter Notebook Artifacts
+# ---------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+
+# ---------------------------
+# Python Cache & Bytecode
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+
+# ---------------------------
+# Python Distribution / Build
+# ---------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+
+# ---------------------------
+# Testing & Coverage
+# ---------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+
+# ---------------------------
+# Logs & Temporary Files
+# ---------------------------
+*.log
+*.tmp
+*.temp
+logs/
+runs/
+tensorboard/
+
+
+# ---------------------------
+# OS Generated Files
+# ---------------------------
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+
+# ---------------------------
+# IDE & Editor Files
+# ---------------------------
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+
+# ---------------------------
+# Gradio / Streamlit Cache
+# ---------------------------
+gradio_cached_examples/
+flagged/
+.gradio/
+
+
+# ---------------------------
+# Environment Variables
+# ---------------------------
+.env
+.env.local
+.env.production
+secrets.yaml
+secrets.json
